@@ -24,37 +24,41 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 
 ## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAzaDEwdjExSDN6Ii8%2BPC9zdmc%2B" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=28&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=293&height=42&lines=Featured+Projects" alt="Featured Projects" />
 
-<table>
-<tr><td>
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA5bDEwLTUgMTAgNS0xMCA1eiBNNiAxMXY1YzMgMyA5IDMgMTIgMHYtNSBNMjIgOXY2Ii8%2BPC9zdmc%2B" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=150&height=40&lines=ExamEase" alt="ExamEase" /></h3>
+<h3 align="center"><img align="middle" src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA5bDEwLTUgMTAgNS0xMCA1eiBNNiAxMXY1YzMgMyA5IDMgMTIgMHYtNSBNMjIgOXY2Ii8%2BPC9zdmc%2B" alt="" height="24" /> <img align="middle" src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=150&height=40&lines=ExamEase" alt="ExamEase" /></h3>
 
-**Exam hall seating and invigilation portal** · Team project
+<p align="center"><b>Exam hall seating and invigilation portal</b><br/><sub>TEAM PROJECT</sub></p>
 
-- Seats students using branch and consecutive-USN spacing rules
-- Assigns eligible invigilators and tracks their workload
-- Creates seating charts and attendance sheets, with CSV downloads
-- Lets students find their seat by USN
+- Rule-based student seating
+- Invigilator duty assignment
+- Seating and attendance reports
+- Seat lookup by USN
 
-<img src="https://img.shields.io/badge/Java_17-1c1f26?style=for-the-badge&logo=openjdk&logoColor=7c83ff" alt="Java 17" /> <img src="https://img.shields.io/badge/Spring_Boot-1c1f26?style=for-the-badge&logo=springboot&logoColor=7c83ff" alt="Spring Boot" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" /> <img src="https://img.shields.io/badge/Docker-1c1f26?style=for-the-badge&logo=docker&logoColor=7c83ff" alt="Docker" />
+<p align="center"><img src="https://img.shields.io/badge/Java_17-1c1f26?style=for-the-badge&logo=openjdk&logoColor=7c83ff" alt="Java 17" height="22" /> <img src="https://img.shields.io/badge/Spring_Boot-1c1f26?style=for-the-badge&logo=springboot&logoColor=7c83ff" alt="Spring Boot" height="22" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" height="22" /> <img src="https://img.shields.io/badge/Docker-1c1f26?style=for-the-badge&logo=docker&logoColor=7c83ff" alt="Docker" height="22" /></p>
 
-<a href="https://github.com/suraaj-sp/ExamEase"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View ExamEase code" /></a>
+<p align="center"><a href="https://github.com/suraaj-sp/ExamEase"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View ExamEase code" /></a></p>
 
-</td></tr>
-<tr><td>
+</td>
+<td width="50%" valign="top">
 
-<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNHY5SDV6IE04IDEyVjNoOHY5IE0xMCA3bDIgMiAzLTQiLz48L3N2Zz4%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=210&height=40&lines=Vote-Checker" alt="Vote-Checker" /></h3>
+<h3 align="center"><img align="middle" src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNHY5SDV6IE04IDEyVjNoOHY5IE0xMCA3bDIgMiAzLTQiLz48L3N2Zz4%3D" alt="" height="24" /> <img align="middle" src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=210&height=40&lines=Vote-Checker" alt="Vote-Checker" /></h3>
 
-**Voter eligibility checker for India** · Web app
+<p align="center"><b>Voter eligibility checker for India</b><br/><sub>WEB APP</sub></p>
 
-- Validates name, age and nationality from a simple form
-- Shows an instant success or error message
+- Simple three-field form
+- Name, age and nationality checks
+- Instant success or error message
+- Live on GitHub Pages
 
-<img src="https://img.shields.io/badge/HTML-1c1f26?style=for-the-badge&logo=html5&logoColor=7c83ff" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1c1f26?style=for-the-badge&logo=css&logoColor=7c83ff" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" />
+<p align="center"><img src="https://img.shields.io/badge/HTML-1c1f26?style=for-the-badge&logo=html5&logoColor=7c83ff" alt="HTML" height="22" /> <img src="https://img.shields.io/badge/CSS-1c1f26?style=for-the-badge&logo=css&logoColor=7c83ff" alt="CSS" height="22" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" height="22" /></p>
 
-<a href="https://suraaj-sp.github.io/Vote-Checker/"><img src="https://img.shields.io/badge/Live_Demo-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyA0bDEzIDgtMTMgOHoiLz48L3N2Zz4%3D" alt="Open Vote-Checker live demo" /></a> <a href="https://github.com/suraaj-sp/Vote-Checker"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View Vote-Checker code" /></a>
+<p align="center"><a href="https://suraaj-sp.github.io/Vote-Checker/"><img src="https://img.shields.io/badge/Live_Demo-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyA0bDEzIDgtMTMgOHoiLz48L3N2Zz4%3D" alt="Open Vote-Checker live demo" /></a> <a href="https://github.com/suraaj-sp/Vote-Checker"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View Vote-Checker code" /></a></p>
 
-</td></tr>
+</td>
+</tr>
 </table>
 
 ## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAgMTRhNCA0IDAgMCAwIDYgMGwzLTNhNCA0IDAgMCAwLTYtNmwtMSAxIE0xNCAxMGE0IDQgMCAwIDAtNiAwbC0zIDNhNCA0IDAgMCAwIDYgNmwxLTEiLz48L3N2Zz4%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=28&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=231&height=42&lines=Let%27s+Connect" alt="Let's Connect" />
