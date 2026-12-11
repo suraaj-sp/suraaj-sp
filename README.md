@@ -1,14 +1,10 @@
 [![Header](./header.png "Header")](https://linkedin.com/in/suraj-s-p-556bb23b7)
 
-# Hello, folks! 👋
+# <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA1aDE2djExSDlsLTUgNHogTTggMTBoLjAxIE0xMiAxMGguMDEgTTE2IDEwaC4wMSIvPjwvc3ZnPg%3D%3D" alt="" height="24" /> Hello, folks!
 
 I'm **Suraj**, a second-year engineering student at **The National Institute of Engineering, Mysuru**. I'm working my way into **AI/ML** and **web development**, one project at a time.
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7c83ff?style=flat-square)](https://linkedin.com/in/suraj-s-p-556bb23b7)
-[![X](https://img.shields.io/badge/Follow-7c83ff?style=flat-square&logo=x&logoColor=white)](https://x.com/Surajsp01)
-[![Email](https://img.shields.io/badge/Email_me-7c83ff?style=flat-square&logo=gmail&logoColor=white)](mailto:surajspz2001@gmail.com)
-
-## 🔧 Technologies & Tools
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNGE1IDUgMCAwIDAtNSA3bC02IDYgNCA0IDYtNmE1IDUgMCAwIDAgNy02bC0zIDMtNC00IDMtM3oiLz48L3N2Zz4%3D" alt="" height="24" /> Technologies & Tools
 
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-1c1f26?style=for-the-badge&logo=python&logoColor=7c83ff" alt="Python" />
@@ -26,27 +22,49 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 <img src="https://img.shields.io/badge/Bash-1c1f26?style=for-the-badge&logo=gnubash&logoColor=7c83ff" alt="Bash" />
 <img src="https://img.shields.io/badge/Git-1c1f26?style=for-the-badge&logo=git&logoColor=7c83ff" alt="Git" />
 
-## 🚀 Featured Projects
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAzaDEwdjExSDN6Ii8%2BPC9zdmc%2B" alt="" height="24" /> Featured Projects
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<h3>🏫 <a href="https://github.com/suraaj-sp/ExamEase">ExamEase</a></h3>
-<p>Takes on two exam-time chores: allocating students to halls and assigning invigilators. Built as a team project.</p>
-<p><code>Java</code></p>
-</td>
-<td width="50%" valign="top">
-<h3>🗳️ <a href="https://github.com/suraaj-sp/Vote-Checker">Vote-Checker</a></h3>
-<p>A simple web app that checks name, age and nationality to tell whether a person can vote in India.</p>
-<p><code>Web</code></p>
-</td>
-</tr>
+<tr><td>
+
+<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA5bDEwLTUgMTAgNS0xMCA1eiBNNiAxMXY1YzMgMyA5IDMgMTIgMHYtNSBNMjIgOXY2Ii8%2BPC9zdmc%2B" alt="" height="24" /> ExamEase</h3>
+
+**Exam hall seating and invigilation portal** · Team project
+
+- Seats students using branch and consecutive-USN spacing rules
+- Assigns eligible invigilators and tracks their workload
+- Creates seating charts and attendance sheets, with CSV downloads
+- Lets students find their seat by USN
+
+<img src="https://img.shields.io/badge/Java_17-1c1f26?style=for-the-badge&logo=openjdk&logoColor=7c83ff" alt="Java 17" /> <img src="https://img.shields.io/badge/Spring_Boot-1c1f26?style=for-the-badge&logo=springboot&logoColor=7c83ff" alt="Spring Boot" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" /> <img src="https://img.shields.io/badge/Docker-1c1f26?style=for-the-badge&logo=docker&logoColor=7c83ff" alt="Docker" />
+
+<a href="https://github.com/suraaj-sp/ExamEase"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View ExamEase code" /></a>
+
+</td></tr>
+<tr><td>
+
+<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNHY5SDV6IE04IDEyVjNoOHY5IE0xMCA3bDIgMiAzLTQiLz48L3N2Zz4%3D" alt="" height="24" /> Vote-Checker</h3>
+
+**Voter eligibility checker for India** · Web app
+
+- Validates name, age and nationality from a simple form
+- Shows an instant success or error message
+
+<img src="https://img.shields.io/badge/HTML-1c1f26?style=for-the-badge&logo=html5&logoColor=7c83ff" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1c1f26?style=for-the-badge&logo=css&logoColor=7c83ff" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=7c83ff" alt="JavaScript" />
+
+<a href="https://suraaj-sp.github.io/Vote-Checker/"><img src="https://img.shields.io/badge/Live_Demo-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyA0bDEzIDgtMTMgOHoiLz48L3N2Zz4%3D" alt="Open Vote-Checker live demo" /></a> <a href="https://github.com/suraaj-sp/Vote-Checker"><img src="https://img.shields.io/badge/View_Code-1c1f26?style=for-the-badge&logo=github&logoColor=7c83ff" alt="View Vote-Checker code" /></a>
+
+</td></tr>
 </table>
 
----
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAgMTRhNCA0IDAgMCAwIDYgMGwzLTNhNCA0IDAgMCAwLTYtNmwtMSAxIE0xNCAxMGE0IDQgMCAwIDAtNiAwbC0zIDNhNCA0IDAgMCAwIDYgNmwxLTEiLz48L3N2Zz4%3D" alt="" height="24" /> Let's Connect
 
 <div align="center">
 
-*Open to learning, building and collaborating.* &nbsp;[Say hello →](https://linkedin.com/in/suraj-s-p-556bb23b7)
+Have an idea, a project or a question? My inbox is open.
+
+<a href="https://linkedin.com/in/suraj-s-p-556bb23b7"><img src="https://img.shields.io/badge/LinkedIn-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA4aDE4djEySDN6IE05IDhWNGg2djQgTTMgMTNoMTgiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+<a href="https://x.com/Surajsp01"><img src="https://img.shields.io/badge/@Surajsp01-1c1f26?style=for-the-badge&logo=x&logoColor=7c83ff" alt="X" /></a>
+<a href="mailto:surajspz2001@gmail.com"><img src="https://img.shields.io/badge/Email-1c1f26?style=for-the-badge&logo=gmail&logoColor=7c83ff" alt="Email" /></a>
 
 </div>
