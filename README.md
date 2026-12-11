@@ -1,47 +1,31 @@
-# Suraj S P
+[![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f1115,100:3a3f4b&height=200&text=Suraj%20S%20P&fontSize=52&fontColor=ffffff&fontAlignY=42&desc=AI%2FML%20%C2%B7%20Web%20Development&descSize=18&descAlignY=66)](https://linkedin.com/in/suraj-s-p-556bb23b7)
 
-**AI/ML and Web Development**<br/>
-Second-year BE student at The National Institute of Engineering, Mysuru
+# Namaste! 🙏
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-24292f?style=flat-square)](https://linkedin.com/in/suraj-s-p-556bb23b7)
-[![X](https://img.shields.io/badge/X-24292f?style=flat-square&logo=x&logoColor=white)](https://x.com/Surajsp01)
-[![Email](https://img.shields.io/badge/Email-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:surajspz2001@gmail.com)
+I'm Suraj, a second-year engineering student at NIE Mysuru, exploring machine learning and the web. Reach me on [LinkedIn](https://linkedin.com/in/suraj-s-p-556bb23b7), [X](https://x.com/Surajsp01) or [email](mailto:surajspz2001@gmail.com).
 
----
+## ⚙️ My Toolbox
 
-## Featured projects
+![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnubash&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Code-C%2B%2B-informational?style=flat&logo=cplusplus&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=openjdk&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Backend-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Data-NumPy-informational?style=flat&logo=numpy&logoColor=white&color=7c83ff)
+![](https://img.shields.io/badge/Data-Pandas-informational?style=flat&logo=pandas&logoColor=white&color=7c83ff)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🧪 What I've Built
 
-### 🗂️ ExamEase
-Exam hall allocation and invigilation system, built as a team project.
+- [**ExamEase**](https://github.com/suraaj-sp/ExamEase): exam hall allocation and invigilation system (Java, team project)
+- [**Vote-Checker**](https://github.com/suraaj-sp/Vote-Checker): checks voting eligibility in India
 
-`Java`
+## 📊 GitHub Activity
 
-[View project →](https://github.com/suraaj-sp/ExamEase)
-
-</td>
-<td width="50%" valign="top">
-
-### 🗳️ Vote-Checker
-Web app that checks whether a person is eligible to vote in India.
-
-`Web`
-
-[View project →](https://github.com/suraaj-sp/Vote-Checker)
-
-</td>
-</tr>
-</table>
-
-## Skills
-
-<table>
-<tr>
-<td align="center" width="33%"><b>Languages</b><br/><br/><img src="https://skillicons.dev/icons?i=python,cpp,java,js&theme=dark" alt="Python, C++, Java, JavaScript" /></td>
-<td align="center" width="33%"><b>Backend and data</b><br/><br/>FastAPI · NumPy · Pandas</td>
-<td align="center" width="33%"><b>Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git, GitHub" /></td>
-</tr>
-</table>
+<a href="https://github.com/suraaj-sp?tab=repositories">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=suraaj-sp&layout=compact&title_color=ffffff&text_color=c9cacc&bg_color=15171c" alt="Top languages" />
+</a>
+<a href="https://github.com/suraaj-sp">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=suraaj-sp&show_icons=true&title_color=ffffff&text_color=c9cacc&icon_color=7c83ff&bg_color=15171c" alt="GitHub stats" />
+</a>
