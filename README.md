@@ -1,10 +1,10 @@
 [![Header](./header.png "Header")](https://linkedin.com/in/suraj-s-p-556bb23b7)
 
-# <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA1aDE2djExSDlsLTUgNHogTTggMTBoLjAxIE0xMiAxMGguMDEgTTE2IDEwaC4wMSIvPjwvc3ZnPg%3D%3D" alt="" height="24" /> Hello, folks!
+# <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA1aDE2djExSDlsLTUgNHogTTggMTBoLjAxIE0xMiAxMGguMDEgTTE2IDEwaC4wMSIvPjwvc3ZnPg%3D%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=34&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=300&height=50&lines=Hello%2C+folks%21" alt="Hello, folks!" />
 
 I'm **Suraj**, a second-year engineering student at **The National Institute of Engineering, Mysuru**. I'm working my way into **AI/ML** and **web development**, one project at a time.
 
-## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNGE1IDUgMCAwIDAtNSA3bC02IDYgNCA0IDYtNmE1IDUgMCAwIDAgNy02bC0zIDMtNC00IDMtM3oiLz48L3N2Zz4%3D" alt="" height="24" /> Technologies & Tools
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgNGE1IDUgMCAwIDAtNSA3bC02IDYgNCA0IDYtNmE1IDUgMCAwIDAgNy02bC0zIDMtNC00IDMtM3oiLz48L3N2Zz4%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=28&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=340&height=42&lines=Technologies+%26+Tools" alt="Technologies & Tools" />
 
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-1c1f26?style=for-the-badge&logo=python&logoColor=7c83ff" alt="Python" />
@@ -22,12 +22,12 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 <img src="https://img.shields.io/badge/Bash-1c1f26?style=for-the-badge&logo=gnubash&logoColor=7c83ff" alt="Bash" />
 <img src="https://img.shields.io/badge/Git-1c1f26?style=for-the-badge&logo=git&logoColor=7c83ff" alt="Git" />
 
-## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAzaDEwdjExSDN6Ii8%2BPC9zdmc%2B" alt="" height="24" /> Featured Projects
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDZsMiAzaDEwdjExSDN6Ii8%2BPC9zdmc%2B" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=28&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=293&height=42&lines=Featured+Projects" alt="Featured Projects" />
 
 <table>
 <tr><td>
 
-<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA5bDEwLTUgMTAgNS0xMCA1eiBNNiAxMXY1YzMgMyA5IDMgMTIgMHYtNSBNMjIgOXY2Ii8%2BPC9zdmc%2B" alt="" height="24" /> ExamEase</h3>
+<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiA5bDEwLTUgMTAgNS0xMCA1eiBNNiAxMXY1YzMgMyA5IDMgMTIgMHYtNSBNMjIgOXY2Ii8%2BPC9zdmc%2B" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=150&height=40&lines=ExamEase" alt="ExamEase" /></h3>
 
 **Exam hall seating and invigilation portal** · Team project
 
@@ -43,7 +43,7 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 </td></tr>
 <tr><td>
 
-<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNHY5SDV6IE04IDEyVjNoOHY5IE0xMCA3bDIgMiAzLTQiLz48L3N2Zz4%3D" alt="" height="24" /> Vote-Checker</h3>
+<h3><img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAxMmgxNHY5SDV6IE04IDEyVjNoOHY5IE0xMCA3bDIgMiAzLTQiLz48L3N2Zz4%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=26&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=210&height=40&lines=Vote-Checker" alt="Vote-Checker" /></h3>
 
 **Voter eligibility checker for India** · Web app
 
@@ -57,7 +57,7 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 </td></tr>
 </table>
 
-## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAgMTRhNCA0IDAgMCAwIDYgMGwzLTNhNCA0IDAgMCAwLTYtNmwtMSAxIE0xNCAxMGE0IDQgMCAwIDAtNiAwbC0zIDNhNCA0IDAgMCAwIDYgNmwxLTEiLz48L3N2Zz4%3D" alt="" height="24" /> Let's Connect
+## <img src="https://img.shields.io/badge/-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjN2M4M2ZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTAgMTRhNCA0IDAgMCAwIDYgMGwzLTNhNCA0IDAgMCAwLTYtNmwtMSAxIE0xNCAxMGE0IDQgMCAwIDAtNiAwbC0zIDNhNCA0IDAgMCAwIDYgNmwxLTEiLz48L3N2Zz4%3D" alt="" height="24" /> <img src="https://readme-typing-svg.demolab.com?font=Kalam&weight=700&size=28&duration=1500&color=7C83FF&vCenter=true&repeat=false&width=231&height=42&lines=Let%27s+Connect" alt="Let's Connect" />
 
 <div align="center">
 
