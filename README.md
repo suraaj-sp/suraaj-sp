@@ -1,31 +1,22 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Suraj S P · AI/ML and Web Development · NIE Mysuru" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050506,100:2a2d34&height=240&text=SURAJ%20S%20P&fontSize=60&fontColor=f4f4f5&fontAlignY=44&desc=AI%20%2F%20ML%20%C2%B7%20WEB%20DEVELOPMENT&descSize=17&descAlignY=68" width="100%" alt="Suraj S P, AI/ML and web development" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1500&color=C9CCD3&center=true&vCenter=true&width=640&height=60&lines=Second-year+engineering+student+%40+NIE+Mysuru;Learning+to+build+intelligent+things+for+the+web" alt="Second-year engineering student at NIE Mysuru" />
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-111317?style=for-the-badge)](https://linkedin.com/in/suraj-s-p-556bb23b7)
+[![X](https://img.shields.io/badge/X-111317?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Surajsp01)
+[![Email](https://img.shields.io/badge/EMAIL-111317?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajspz2001@gmail.com)
 
 <br/><br/>
 
-*Second-year engineering student, learning to build intelligent things for the web.*
+<img src="https://skillicons.dev/icons?i=python,cpp,java,js,fastapi,git,github&theme=dark" alt="Python, C++, Java, JavaScript, FastAPI, Git, GitHub" />
 
-<br/>
+<br/><br/>
 
-[LinkedIn](https://linkedin.com/in/suraj-s-p-556bb23b7) &nbsp;·&nbsp; [X](https://x.com/Surajsp01) &nbsp;·&nbsp; [Email](mailto:surajspz2001@gmail.com)
-
-<br/>
-
-─────── &nbsp; **T O O L K I T** &nbsp; ───────
-
-`Python` &nbsp; `C++` &nbsp; `Java` &nbsp; `JavaScript` &nbsp; `FastAPI` &nbsp; `NumPy` &nbsp; `Pandas`
-
-<br/>
-
-─────── &nbsp; **W O R K** &nbsp; ───────
-
-**ExamEase**<br/>
-Exam hall allocation and invigilation system<br/>
-<sub>JAVA · TEAM PROJECT</sub>
-
-**[Vote-Checker](https://github.com/suraaj-sp/Vote-Checker)**<br/>
-Voting eligibility checker for India<br/>
-<sub>WEB APP</sub>
+| **[ExamEase](https://github.com/suraaj-sp/ExamEase)** | **[Vote-Checker](https://github.com/suraaj-sp/Vote-Checker)** |
+|:---:|:---:|
+| Exam hall allocation and invigilation system | Voting eligibility checker for India |
+| `Java` | `Web` |
 
 </div>
