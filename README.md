@@ -8,9 +8,12 @@ I'm **Suraj**, a second-year engineering student at **The National Institute of 
 
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-1c1f26?style=for-the-badge&logo=python&logoColor=3B82F6" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-1c1f26?style=for-the-badge&logo=cplusplus&logoColor=3B82F6" alt="C++" />
+<img src="https://img.shields.io/badge/C-1c1f26?style=for-the-badge&logo=c&logoColor=3B82F6" alt="C" />
 <img src="https://img.shields.io/badge/Java-1c1f26?style=for-the-badge&logo=openjdk&logoColor=3B82F6" alt="Java" />
 <img src="https://img.shields.io/badge/JavaScript-1c1f26?style=for-the-badge&logo=javascript&logoColor=3B82F6" alt="JavaScript" />
+<img src="https://img.shields.io/badge/SQL-1c1f26?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjM2I4MmY2IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA2YzAtNCAxNi00IDE2IDBzLTE2IDQtMTYgMHYxMmMwIDQgMTYgNCAxNiAwVjYgTTQgMTJjMCA0IDE2IDQgMTYgMCIvPjwvc3ZnPg%3D%3D&logoColor=3B82F6" alt="SQL" />
+<img src="https://img.shields.io/badge/HTML-1c1f26?style=for-the-badge&logo=html5&logoColor=3B82F6" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1c1f26?style=for-the-badge&logo=css&logoColor=3B82F6" alt="CSS" />
 
 **Backend & Data**<br/>
 <img src="https://img.shields.io/badge/FastAPI-1c1f26?style=for-the-badge&logo=fastapi&logoColor=3B82F6" alt="FastAPI" />
