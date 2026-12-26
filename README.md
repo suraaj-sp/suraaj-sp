@@ -1,4 +1,10 @@
-<img src="./desktop.svg" width="100%" alt="Suraj SP, AI/ML and web development, BE 2nd year at NIE, Mysuru" />
+<div align="center">
+
+# Suraj SP
+
+**AI/ML and web development** · BE 2nd year, NIE, Mysuru
+
+</div>
 
 <div align="center">
 
