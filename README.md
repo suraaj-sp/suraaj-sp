@@ -8,7 +8,6 @@
 
 <div align="center">
 
-**Open to internships in web development and AI/ML**
 
 [**Email**](mailto:surajspz2001@gmail.com) · [**LinkedIn**](https://linkedin.com/in/suraj-s-p-556bb23b7) · [**X**](https://x.com/Surajsp01)
 
