@@ -1,16 +1,60 @@
-<img src="./desktop.svg" width="100%" alt="Suraj SP, BE 2nd year at NIE, Mysuru. AI/ML and web development" />
+<img src="./desktop.svg" width="100%" alt="Suraj SP, AI/ML and web development, BE 2nd year at NIE, Mysuru" />
 
-## Projects
+<div align="center">
 
-### [ExamEase](https://github.com/suraaj-sp/ExamEase) · [Live demo](https://examease-9108.onrender.com/)
-A team-built portal for exam hall seating and invigilation. Seats students by rules, assigns invigilator duties, creates seating and attendance reports, and finds seats by USN.
+**Open to internships in web development and AI/ML**
+
+[**Email**](mailto:surajspz2001@gmail.com) · [**LinkedIn**](https://linkedin.com/in/suraj-s-p-556bb23b7) · [**X**](https://x.com/Surajsp01)
+
+</div>
+
+## About
+
+I'm a 2nd year Bachelor of Engineering student at NIE, Mysuru. I like turning ideas into useful software and building focused tools that make everyday work simpler.
+
+## Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ExamEase
+Exam hall seating and invigilation portal, built as a team.
+
+- Rule-based student seating
+- Invigilator duty assignment
+- Seating and attendance reports
+- Seat search by USN
 
 `Java 17` `Spring Boot` `JavaScript` `Docker`
 
-### [Vote-Checker](https://github.com/suraaj-sp/Vote-Checker) · [Live demo](https://suraaj-sp.github.io/Vote-Checker/)
-A web app that checks voter eligibility in India and shows the result instantly.
+[**Live demo**](https://examease-9108.onrender.com/) · [**Code**](https://github.com/suraaj-sp/ExamEase)
+
+</td>
+<td width="50%" valign="top">
+
+### Vote-Checker
+Web app that checks voter eligibility in India.
+
+- Takes name, age and nationality
+- Instant success or error message
 
 `HTML` `CSS` `JavaScript`
 
-## Contact
-[LinkedIn](https://linkedin.com/in/suraj-s-p-556bb23b7) · [X](https://x.com/Surajsp01) · [Email](mailto:surajspz2001@gmail.com)
+[**Live demo**](https://suraaj-sp.github.io/Vote-Checker/) · [**Code**](https://github.com/suraaj-sp/Vote-Checker)
+
+</td>
+</tr>
+</table>
+
+## Tech stack
+
+<img src="https://skillicons.dev/icons?i=python,c,java,js,html,css,fastapi,spring,docker,linux,bash,git" height="40" alt="Python, C, Java, JavaScript, HTML, CSS, FastAPI, Spring Boot, Docker, Linux, Bash, Git" />
+
+**Data:** NumPy, Pandas, Matplotlib, Seaborn  
+**Database language:** SQL  
+**Editors:** Neovim, VS Code, PyCharm, Jupyter
+
+## Currently building my foundation in
+
+Linux · C · Python
