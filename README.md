@@ -1,4 +1,4 @@
-# Hi there, I am Suraj 👋 :octocat:
+# Hi there, I am Suraj 👋 <img src="mascot.png" width="64" alt="Pixel astronaut">
 
 ## About Me: 👽
 
