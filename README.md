@@ -50,11 +50,27 @@ Web app that checks voter eligibility in India.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### PyChain
+A blockchain you can look inside, built to learn core Python concepts. Under development.
+
+- RSA-signed wallet transactions
+- Proof-of-work mining
+- Web dashboard and block explorer
+
+`Python` `Flask` `JavaScript`
+
+[**Code**](https://github.com/suraaj-sp/PyChain)
+
+</td>
+</tr>
 </table>
 
 ## Tech stack
 
-<img src="https://skillicons.dev/icons?i=python,c,java,js,html,css,fastapi,spring,docker,linux,bash,git" height="40" alt="Python, C, Java, JavaScript, HTML, CSS, FastAPI, Spring Boot, Docker, Linux, Bash, Git" />
+<img src="https://skillicons.dev/icons?i=python,c,java,js,html,css,fastapi,flask,spring,docker,linux,bash,git" height="40" alt="Python, C, Java, JavaScript, HTML, CSS, FastAPI, Flask, Spring Boot, Docker, Linux, Bash, Git" />
 
 **Data:** NumPy, Pandas, Matplotlib, Seaborn  
 **Database language:** SQL  
