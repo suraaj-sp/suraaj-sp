@@ -1,19 +1,12 @@
-<<<<<<< HEAD
 # Hi there, I am Suraj <img src="mascot.png" width="90" alt="Pixel astronaut">
 
 ## About Me: <img src="icons/about.png" width="24" alt="">
-=======
-# Hi there, I am Suraj 👋 <img src="mascot.png" width="64" alt="Pixel astronaut">
-
-## About Me: 👽
->>>>>>> 137f55b1b4f6fd3fe5f5565a2270df5aba431c7d
 
 I am a CSE undergraduate at **The National Institute of Engineering, Mysuru**, in my 2nd year.\
 My interests are **AI/ML and web development**.
 
 I like turning ideas into useful software and building focused tools that make everyday work simpler.
 
-<<<<<<< HEAD
 I am currently working on **PyChain**, a blockchain you can look inside. <img src="icons/work.png" width="16" alt="">\
 Currently strengthening Linux, C and Python. <img src="icons/learn.png" width="16" alt="">
 
@@ -26,20 +19,6 @@ Currently strengthening Linux, C and Python. <img src="icons/learn.png" width="1
 <img src="icons/edit.png" width="16" alt=""> **Editors:** Neovim, VS Code, PyCharm, Jupyter
 
 ## Projects <img src="icons/rocket.png" width="24" alt="">
-=======
-I am currently working on **PyChain**, a blockchain you can look inside. 🕵️\
-Currently strengthening Linux, C and Python. 🌱
-
-## Tech Stack 🛠️
-
-💻 **Languages:** Python, Java, C, JavaScript, SQL, HTML, CSS\
-🧩 **Frameworks:** Spring Boot, Flask, FastAPI\
-📊 **Data:** NumPy, Pandas, Matplotlib, Seaborn\
-🔧 **Tools:** Git, Docker, Linux, Bash\
-📝 **Editors:** Neovim, VS Code, PyCharm, Jupyter
-
-## Projects 🚀
->>>>>>> 137f55b1b4f6fd3fe5f5565a2270df5aba431c7d
 
 **ExamEase** (team project) · [Live demo](https://examease-9108.onrender.com/) · [Code](https://github.com/suraaj-sp/ExamEase)\
 *Java 17, Spring Boot, JavaScript, Docker*
@@ -58,16 +37,8 @@ Currently strengthening Linux, C and Python. 🌱
 
 - Built a web app that checks voter eligibility in India from name, age and nationality
 
-<<<<<<< HEAD
 ## How to reach me <img src="icons/chat.png" width="24" alt="">
 
 <img src="icons/mail.png" width="16" alt=""> Write to me at [surajspz2001@gmail.com](mailto:surajspz2001@gmail.com)\
 <img src="icons/link.png" width="16" alt=""> And making connections on [LinkedIn](https://linkedin.com/in/suraj-s-p-556bb23b7)\
 <img src="icons/chat.png" width="16" alt=""> You can also find me on [X](https://x.com/Surajsp01)
-=======
-## How to reach me
-
-📧 Write to me at [surajspz2001@gmail.com](mailto:surajspz2001@gmail.com)\
-🤝 And making connections on [LinkedIn](https://linkedin.com/in/suraj-s-p-556bb23b7)\
-💬 You can also find me on [X](https://x.com/Surajsp01)
->>>>>>> 137f55b1b4f6fd3fe5f5565a2270df5aba431c7d
