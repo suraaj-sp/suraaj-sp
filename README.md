@@ -38,7 +38,7 @@ Exam hall seating and invigilation portal with rule-based seating, duty assignme
 
 ---
 
-### PyChain (under development)
+### PyChain
 
 A hands-on Python blockchain that shows core blockchain ideas through working code.
 
