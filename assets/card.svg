@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f6ef7"/><stop offset="1" stop-color="#7cc4ff"/></linearGradient><clipPath id="c"><rect width="1200" height="240" rx="20"/></clipPath></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1D5BDC"/><stop offset="1" stop-color="#22B8C8"/></linearGradient><clipPath id="c"><rect width="1200" height="240" rx="20"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="1200" height="240" fill="url(#g)"/>
 <path fill="#fff" opacity=".18" d="M0 190C220 140 430 240 660 195S1010 140 1200 180V240H0Z"/>
 <path fill="#fff" opacity=".22" d="M0 215C250 180 420 250 700 215S1030 180 1200 210V240H0Z"/></g>
-<g text-anchor="middle" fill="#fff" font-family="Georgia,serif"><text x="600" y="100" font-size="60">Suraj S P</text><rect x="565" y="124" width="70" height="4" rx="2"/><text x="600" y="168" font-size="23">AI/ML  ·  Backend  ·  Web</text></g>
+<g text-anchor="middle" fill="#fff" font-family="Georgia,serif"><text x="600" y="100" font-size="60">Suraj S P</text><rect x="565" y="124" width="70" height="4" rx="2" fill="#7EE7E0"/><text x="600" y="168" font-size="23">AI/ML  ·  Backend  ·  Web</text></g>
 </svg>
