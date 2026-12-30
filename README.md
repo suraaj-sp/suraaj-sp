@@ -5,32 +5,32 @@
 Second-year engineering student with an interest in AI/ML and web development.<br>
 I build focused software that makes everyday work simpler.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDloNHYxMkgzek0xMCA5aDR2MmMyLTQgNy0zIDcgMnY4aC00di03YzAtMy0zLTMtMyAwdjdoLTR6Ii8%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuMyIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://linkedin.com/in/suraj-s-p-556bb23b7) [![Email](https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:surajspz2001@gmail.com) [![X](https://img.shields.io/badge/X-0F766E?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Surajsp01)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4QTZGRiI%2BPHBhdGggZD0iTTMgOWg0djEySDN6TTEwIDloNHYyYzItNCA3LTMgNyAydjhoLTR2LTdjMC0zLTMtMy0zIDB2N2gtNHoiLz48Y2lyY2xlIGN4PSI1IiBjeT0iNSIgcj0iMi4zIi8%2BPC9zdmc%2B&logoColor=58A6FF)](https://linkedin.com/in/suraj-s-p-556bb23b7) [![Email](https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF)](mailto:surajspz2001@gmail.com) [![X](https://img.shields.io/badge/X-161B22?style=for-the-badge&logo=x&logoColor=58A6FF)](https://x.com/Surajsp01)
 
 </div>
 
-## ![Tech stack](https://img.shields.io/badge/Tech_stack-0F766E?style=for-the-badge)
+## ![Tech stack](https://img.shields.io/badge/Tech_stack-161B22?style=for-the-badge)
 
 **Languages**<br>
-[![Python](https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![C](https://img.shields.io/badge/C-0F766E?style=for-the-badge&logo=c&logoColor=white)](https://www.c-language.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![SQL](https://img.shields.io/badge/SQL-0F766E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDhjMyAzIDEzIDMgMTYgMHY0Yy0zIDMtMTMgMy0xNiAwek00IDE1YzMgMyAxMyAzIDE2IDB2NGMtMyAzLTEzIDMtMTYgMHoiLz48L3N2Zz4%3D&logoColor=white)](https://en.wikipedia.org/wiki/SQL) [![HTML](https://img.shields.io/badge/HTML-0F766E?style=for-the-badge&logo=html5&logoColor=white)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-0F766E?style=for-the-badge&logo=css&logoColor=white)](https://www.w3.org/Style/CSS/)
+[![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=58A6FF)](https://www.python.org/) [![C](https://img.shields.io/badge/C-161B22?style=for-the-badge&logo=c&logoColor=58A6FF)](https://www.c-language.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=58A6FF)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![SQL](https://img.shields.io/badge/SQL-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4QTZGRiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjgiIHJ5PSIzIi8%2BPHBhdGggZD0iTTQgOGMzIDMgMTMgMyAxNiAwdjRjLTMgMy0xMyAzLTE2IDB6TTQgMTVjMyAzIDEzIDMgMTYgMHY0Yy0zIDMtMTMgMy0xNiAweiIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF)](https://en.wikipedia.org/wiki/SQL) [![HTML](https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=58A6FF)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=58A6FF)](https://www.w3.org/Style/CSS/)
 
 **Tools and platforms**<br>
-[![Git](https://img.shields.io/badge/Git-0F766E?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/) [![Docker](https://img.shields.io/badge/Docker-0F766E?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/) [![Linux](https://img.shields.io/badge/Linux-0F766E?style=for-the-badge&logo=linux&logoColor=white)](https://www.kernel.org/) [![Bash](https://img.shields.io/badge/Bash-0F766E?style=for-the-badge&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=58A6FF)](https://git-scm.com/) [![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/) [![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=58A6FF)](https://www.docker.com/) [![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=58A6FF)](https://www.kernel.org/) [![Bash](https://img.shields.io/badge/Bash-161B22?style=for-the-badge&logo=gnubash&logoColor=58A6FF)](https://www.gnu.org/software/bash/)
 
 **Frameworks and libraries**<br>
-[![Flask](https://img.shields.io/badge/Flask-0F766E?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-0F766E?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/) [![NumPy](https://img.shields.io/badge/NumPy-0F766E?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/) [![Pandas](https://img.shields.io/badge/Pandas-0F766E?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![Matplotlib](https://img.shields.io/badge/Matplotlib-0F766E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDEzaDR2OEgzek0xMCAzaDR2MThoLTR6TTE3IDloNHYxMmgtNHoiLz48L3N2Zz4%3D&logoColor=white)](https://matplotlib.org/) [![Seaborn](https://img.shields.io/badge/Seaborn-0F766E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDIwQzggMjAgOCA0IDEyIDRzNCAxNiAxMCAxNnoiLz48L3N2Zz4%3D&logoColor=white)](https://seaborn.pydata.org/)
+[![Flask](https://img.shields.io/badge/Flask-161B22?style=for-the-badge&logo=flask&logoColor=58A6FF)](https://flask.palletsprojects.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=for-the-badge&logo=fastapi&logoColor=58A6FF)](https://fastapi.tiangolo.com/) [![NumPy](https://img.shields.io/badge/NumPy-161B22?style=for-the-badge&logo=numpy&logoColor=58A6FF)](https://numpy.org/) [![Pandas](https://img.shields.io/badge/Pandas-161B22?style=for-the-badge&logo=pandas&logoColor=58A6FF)](https://pandas.pydata.org/) [![Matplotlib](https://img.shields.io/badge/Matplotlib-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4QTZGRiI%2BPHBhdGggZD0iTTMgMTNoNHY4SDN6TTEwIDNoNHYxOGgtNHpNMTcgOWg0djEyaC00eiIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF)](https://matplotlib.org/) [![Seaborn](https://img.shields.io/badge/Seaborn-161B22?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzU4QTZGRiI%2BPHBhdGggZD0iTTIgMjBDOCAyMCA4IDQgMTIgNHM0IDE2IDEwIDE2eiIvPjwvc3ZnPg%3D%3D&logoColor=58A6FF)](https://seaborn.pydata.org/)
 
-## ![Projects](https://img.shields.io/badge/Projects-0F766E?style=for-the-badge)
+## ![Projects](https://img.shields.io/badge/Projects-161B22?style=for-the-badge)
 
-### [![ExamEase](https://img.shields.io/badge/ExamEase-0F766E?style=for-the-badge)](https://github.com/suraaj-sp/ExamEase) (team project)
+### [![ExamEase](https://img.shields.io/badge/ExamEase-161B22?style=for-the-badge)](https://github.com/suraaj-sp/ExamEase) (team project)
 
 Exam hall seating and invigilation portal with rule-based seating, duty assignment, reports and seat search by USN.
 
-[![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Docker](https://img.shields.io/badge/Docker-0F766E?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=58A6FF)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Docker](https://img.shields.io/badge/Docker-161B22?style=for-the-badge&logo=docker&logoColor=58A6FF)](https://www.docker.com/)
 
-[![Code](https://img.shields.io/badge/Code-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suraaj-sp/ExamEase) [![Live Demo](https://img.shields.io/badge/Live_Demo-0F766E?style=for-the-badge&logo=render&logoColor=white)](https://examease-9108.onrender.com/)
+[![Code](https://img.shields.io/badge/Code-161B22?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/suraaj-sp/ExamEase) [![Live Demo](https://img.shields.io/badge/Live_Demo-161B22?style=for-the-badge&logo=render&logoColor=58A6FF)](https://examease-9108.onrender.com/)
 
-### [![PyChain](https://img.shields.io/badge/PyChain-0F766E?style=for-the-badge)](https://github.com/suraaj-sp/PyChain)
+### [![PyChain](https://img.shields.io/badge/PyChain-161B22?style=for-the-badge)](https://github.com/suraaj-sp/PyChain)
 
 A hands-on Python blockchain that shows core blockchain ideas through working code.
 
@@ -40,9 +40,9 @@ A hands-on Python blockchain that shows core blockchain ideas through working co
 - **Persistence:** chain, pending transactions and peers are saved as JSON
 - **Dashboard:** browser UI for wallets, mining, exploring blocks and managing peers
 
-[![Python](https://img.shields.io/badge/Python-0F766E?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![Flask](https://img.shields.io/badge/Flask-0F766E?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![HTML](https://img.shields.io/badge/HTML-0F766E?style=for-the-badge&logo=html5&logoColor=white)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-0F766E?style=for-the-badge&logo=css&logoColor=white)](https://www.w3.org/Style/CSS/)
+[![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=58A6FF)](https://www.python.org/) [![Flask](https://img.shields.io/badge/Flask-161B22?style=for-the-badge&logo=flask&logoColor=58A6FF)](https://flask.palletsprojects.com/) [![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=58A6FF)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![HTML](https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=58A6FF)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=58A6FF)](https://www.w3.org/Style/CSS/)
 
-[![Code](https://img.shields.io/badge/Code-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suraaj-sp/PyChain)
+[![Code](https://img.shields.io/badge/Code-161B22?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/suraaj-sp/PyChain)
 
 <details>
 <summary><b>Run it locally</b></summary>
@@ -60,10 +60,10 @@ Then open `http://127.0.0.1:5000/` and click **Create wallet**.
 
 </details>
 
-### [![Vote-Checker](https://img.shields.io/badge/Vote--Checker-0F766E?style=for-the-badge)](https://github.com/suraaj-sp/Vote-Checker)
+### [![Vote-Checker](https://img.shields.io/badge/Vote--Checker-161B22?style=for-the-badge)](https://github.com/suraaj-sp/Vote-Checker)
 
 Web application that checks voter eligibility in India.
 
-[![HTML](https://img.shields.io/badge/HTML-0F766E?style=for-the-badge&logo=html5&logoColor=white)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-0F766E?style=for-the-badge&logo=css&logoColor=white)](https://www.w3.org/Style/CSS/) [![JavaScript](https://img.shields.io/badge/JavaScript-0F766E?style=for-the-badge&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML](https://img.shields.io/badge/HTML-161B22?style=for-the-badge&logo=html5&logoColor=58A6FF)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-161B22?style=for-the-badge&logo=css&logoColor=58A6FF)](https://www.w3.org/Style/CSS/) [![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=for-the-badge&logo=javascript&logoColor=58A6FF)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-[![Code](https://img.shields.io/badge/Code-0F766E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/suraaj-sp/Vote-Checker) [![Live Demo](https://img.shields.io/badge/Live_Demo-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://suraaj-sp.github.io/Vote-Checker/)
+[![Code](https://img.shields.io/badge/Code-161B22?style=for-the-badge&logo=github&logoColor=58A6FF)](https://github.com/suraaj-sp/Vote-Checker) [![Live Demo](https://img.shields.io/badge/Live_Demo-161B22?style=for-the-badge&logo=githubpages&logoColor=58A6FF)](https://suraaj-sp.github.io/Vote-Checker/)
