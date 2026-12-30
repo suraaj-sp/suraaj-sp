@@ -21,12 +21,12 @@ Checks Indian voter eligibility rules in the browser, built with `JavaScript`, `
 **Fundamentals:** data structures and algorithms, Linux and C.
 
 ## Tech Stack
-**Languages:** `Python` `C` `Java` `JavaScript` `SQL` `Bash`
+**Languages:** <img src="assets/python.svg" width="20" height="20" alt=""> Python&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/c.svg" width="20" height="20" alt=""> C&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/java.svg" width="20" height="20" alt=""> Java&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/javascript.svg" width="20" height="20" alt=""> JavaScript&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/sql.svg" width="20" height="20" alt=""> SQL&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/bash.svg" width="20" height="20" alt=""> Bash
 
-**Web and backend:** `HTML` `CSS` `FastAPI` `Flask`
+**Web and backend:** <img src="assets/html.svg" width="20" height="20" alt=""> HTML&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/css.svg" width="20" height="20" alt=""> CSS&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/fastapi.svg" width="20" height="20" alt=""> FastAPI&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/flask.svg" width="20" height="20" alt=""> Flask
 
-**Data:** `NumPy` `Pandas` `Matplotlib` `Seaborn`
+**Data:** <img src="assets/numpy.svg" width="20" height="20" alt=""> NumPy&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/pandas.svg" width="20" height="20" alt=""> Pandas&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/matplotlib.svg" width="20" height="20" alt=""> Matplotlib&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/seaborn.svg" width="20" height="20" alt=""> Seaborn
 
-**Tools:** `Git` `GitHub` `Linux` `Docker`
+**Tools:** <img src="assets/git.svg" width="20" height="20" alt=""> Git&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/github.svg" width="20" height="20" alt=""> GitHub&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/linux.svg" width="20" height="20" alt=""> Linux&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/docker.svg" width="20" height="20" alt=""> Docker
 
-**Learning:** `scikit-learn` `PyTorch`
+**Learning:** <img src="assets/scikit-learn.svg" width="20" height="20" alt=""> scikit-learn&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/pytorch.svg" width="20" height="20" alt=""> PyTorch
