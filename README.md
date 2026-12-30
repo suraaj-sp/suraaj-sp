@@ -1,4 +1,3 @@
-markdown
 ### Hi, I'm Suraj SP 👋
 
 **Computer Science & Engineering Undergraduate** at [The National Institute of Engineering, Mysuru](https://nie.ac.in) • **Aspiring AI/ML Engineer**
@@ -44,4 +43,3 @@ I build backend systems, algorithmic implementations, and data-driven software�
   <img src="https://vercel.app" alt="Suraj SP GitHub Stats" height="160" />
   <img src="https://vercel.app" alt="Top Languages" height="160" />
 </p>
-Use code with caution.
