@@ -17,15 +17,15 @@
 
 <p><img src="assets/head-projects-v3.svg" width="186" alt="Projects"></p>
 
-<p align="center"><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/project-pychain.svg" width="100%" alt="PyChain"></a></p>
-<p align="center"><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/project-examease.svg" width="100%" alt="ExamEase"></a></p>
-<p align="center"><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/project-vote.svg" width="100%" alt="Vote-Checker"></a></p>
+<p align="center"><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/project-pychain.svg" width="70%" alt="PyChain"></a></p>
+<p align="center"><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/project-examease.svg" width="70%" alt="ExamEase"></a></p>
+<p align="center"><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/project-vote.svg" width="70%" alt="Vote-Checker"></a></p>
 
 ---
 
 <p><img src="assets/head-focus-v3.svg" width="244" alt="Current focus"></p>
 
-<p align="center"><img src="assets/focus-cards.svg" width="100%" alt="Current focus: learning ML basics with Python; Python services with FastAPI and Docker; data structures and algorithms, Linux and C"></p>
+<p align="center"><img src="assets/focus-cards.svg" width="70%" alt="Current focus: learning ML basics with Python; Python services with FastAPI and Docker; data structures and algorithms, Linux and C"></p>
 
 <p><img src="assets/head-stack-v3.svg" width="215" alt="Tech stack"></p>
 
