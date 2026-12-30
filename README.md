@@ -9,7 +9,7 @@ I build focused software that makes everyday work simpler.
 
 </div>
 
-## Tech stack
+## ![Tech stack](https://img.shields.io/badge/Tech_stack-30363D?style=for-the-badge)
 
 **Languages**<br>
 [![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)](https://www.python.org/) [![C](https://img.shields.io/badge/C-30363D?style=flat-square&logo=c&logoColor=white)](https://www.c-language.org/) [![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![SQL](https://img.shields.io/badge/SQL-30363D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDhjMyAzIDEzIDMgMTYgMHY0Yy0zIDMtMTMgMy0xNiAwek00IDE1YzMgMyAxMyAzIDE2IDB2NGMtMyAzLTEzIDMtMTYgMHoiLz48L3N2Zz4%3D&logoColor=white)](https://en.wikipedia.org/wiki/SQL) [![HTML](https://img.shields.io/badge/HTML-30363D?style=flat-square&logo=html5&logoColor=white)](https://html.spec.whatwg.org/) [![CSS](https://img.shields.io/badge/CSS-30363D?style=flat-square&logo=css&logoColor=white)](https://www.w3.org/Style/CSS/)
@@ -20,9 +20,9 @@ I build focused software that makes everyday work simpler.
 **Frameworks and libraries**<br>
 [![Flask](https://img.shields.io/badge/Flask-30363D?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com/) [![FastAPI](https://img.shields.io/badge/FastAPI-30363D?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/) [![NumPy](https://img.shields.io/badge/NumPy-30363D?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org/) [![Pandas](https://img.shields.io/badge/Pandas-30363D?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/) [![Matplotlib](https://img.shields.io/badge/Matplotlib-30363D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDEzaDR2OEgzek0xMCAzaDR2MThoLTR6TTE3IDloNHYxMmgtNHoiLz48L3N2Zz4%3D&logoColor=white)](https://matplotlib.org/) [![Seaborn](https://img.shields.io/badge/Seaborn-30363D?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yIDIwQzggMjAgOCA0IDEyIDRzNCAxNiAxMCAxNnoiLz48L3N2Zz4%3D&logoColor=white)](https://seaborn.pydata.org/)
 
-## Projects
+## ![Projects](https://img.shields.io/badge/Projects-30363D?style=for-the-badge)
 
-### [ExamEase](https://github.com/suraaj-sp/ExamEase) (team project)
+### [![ExamEase](https://img.shields.io/badge/ExamEase-30363D?style=for-the-badge)](https://github.com/suraaj-sp/ExamEase) (team project)
 
 Exam hall seating and invigilation portal with rule-based seating, duty assignment, reports and seat search by USN.
 
@@ -30,7 +30,7 @@ Exam hall seating and invigilation portal with rule-based seating, duty assignme
 
 [![Code](https://img.shields.io/badge/Code-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/suraaj-sp/ExamEase) [![Live Demo](https://img.shields.io/badge/Live_Demo-30363D?style=flat-square&logo=render&logoColor=white)](https://examease-9108.onrender.com/)
 
-### [PyChain](https://github.com/suraaj-sp/PyChain)
+### [![PyChain](https://img.shields.io/badge/PyChain-30363D?style=for-the-badge)](https://github.com/suraaj-sp/PyChain)
 
 A hands-on Python blockchain that shows core blockchain ideas through working code.
 
@@ -60,7 +60,7 @@ Then open `http://127.0.0.1:5000/` and click **Create wallet**.
 
 </details>
 
-### [Vote-Checker](https://github.com/suraaj-sp/Vote-Checker)
+### [![Vote-Checker](https://img.shields.io/badge/Vote--Checker-30363D?style=for-the-badge)](https://github.com/suraaj-sp/Vote-Checker)
 
 Web application that checks voter eligibility in India.
 
