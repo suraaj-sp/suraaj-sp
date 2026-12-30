@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Hi, I'm Suraj S P. AI/ML, backend and web." width="100%"></p>
+<p align="center"><img src="assets/header.svg" alt="Hi, I'm Suraj S P. AI/ML, backend and web." width="100%"></p>
 
 <p align="center">
   <a href="https://suraaj-sp.github.io"><img src="https://img.shields.io/badge/Portfolio-b7791f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
