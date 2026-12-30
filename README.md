@@ -43,7 +43,7 @@
 
 | Machine learning | Backend | Fundamentals |
 | :---: | :---: | :---: |
-| **ML workflows and algorithms from scratch, moving into PyTorch and NLP/RAG** | **Python services with typed FastAPI endpoints and Docker** | **Data structures and algorithms, Linux and C** |
+| **Learning machine learning basics with Python** | **Python services with typed FastAPI endpoints and Docker** | **Data structures and algorithms, Linux and C** |
 
 <p><img src="assets/head-stack-v3.svg" width="215" alt="Tech stack"></p>
 
