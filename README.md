@@ -11,25 +11,11 @@
 
 ---
 
-## ⛓️ Spotlight: PyChain <img src="https://img.shields.io/badge/status-completed-2ea44f" alt="Completed">
-
-A multi-node blockchain built from scratch in Python, with a live web dashboard.
-
-<p align="center"><a href="https://github.com/suraaj-sp/PyChain"><img src="https://raw.githubusercontent.com/suraaj-sp/PyChain/main/images/wallet-dashboard.png" alt="PyChain wallet dashboard" width="85%"></a></p>
-
-- 🔐 RSA wallets and SHA-256 signed transactions
-- ⛏️ Proof-of-work mining with rewards
-- 🌐 Peer nodes over HTTP, with longest-chain consensus
-- 🖥️ Flask JSON API and a plain HTML/CSS/JS dashboard
-
-**[View the source →](https://github.com/suraaj-sp/PyChain)**
-
----
-
-## 🚀 More projects
+## 🚀 Projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| **[PyChain](https://github.com/suraaj-sp/PyChain)** | Multi-node blockchain with RSA wallets, proof-of-work mining and a web dashboard | `Python` `Flask` `JavaScript` |
 | **[ExamEase](https://github.com/suraaj-sp/ExamEase)** *(team)* | Exam hall seating and invigilation portal with reports and "Find my seat" by USN | `Java` `Spring Boot` `JavaScript` `Docker` |
 | **[Vote-Checker](https://github.com/suraaj-sp/Vote-Checker)** | Checks Indian voter eligibility rules in the browser | `JavaScript` `HTML` `CSS` |
 
