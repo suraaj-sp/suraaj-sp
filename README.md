@@ -17,33 +17,15 @@
 
 <p><img src="assets/head-projects-v3.svg" width="186" alt="Projects"></p>
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/btn-pychain-v3.svg" width="176" alt="PyChain"></a></p>
-<h4>Blockchain with wallets, mining and a web dashboard</h4>
-<p><img src="https://img.shields.io/badge/Python-5F7F73?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-5F7F73?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
-</td>
-<td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/btn-examease-v3.svg" width="193" alt="ExamEase"></a></p>
-<h4>Team project for exam hall seating and invigilation</h4>
-<p><img src="https://img.shields.io/badge/Java-5F7F73?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-5F7F73?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
-</td>
-<td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/btn-vote-v3.svg" width="212" alt="Vote-Checker"></a></p>
-<h4>Checks Indian voter eligibility rules in the browser</h4>
-<p><img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML-5F7F73?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-5F7F73?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></p>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/project-pychain.svg" width="100%" alt="PyChain"></a></p>
+<p align="center"><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/project-examease.svg" width="100%" alt="ExamEase"></a></p>
+<p align="center"><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/project-vote.svg" width="100%" alt="Vote-Checker"></a></p>
 
 ---
 
 <p><img src="assets/head-focus-v3.svg" width="244" alt="Current focus"></p>
 
-| Machine learning | Backend | Fundamentals |
-| :---: | :---: | :---: |
-| **Learning machine learning basics with Python** | **Python services with typed FastAPI endpoints and Docker** | **Data structures and algorithms, Linux and C** |
+<p align="center"><img src="assets/focus-cards.svg" width="100%" alt="Current focus: learning ML basics with Python; Python services with FastAPI and Docker; data structures and algorithms, Linux and C"></p>
 
 <p><img src="assets/head-stack-v3.svg" width="215" alt="Tech stack"></p>
 
