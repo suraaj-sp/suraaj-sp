@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f2f31"/><stop offset="1" stop-color="#2f4a3f"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <g font-family="Georgia,serif" fill="#fff"><text x="64" y="128" font-size="62">Hi, I'm Suraj S P</text></g>
+  <g font-family="Consolas,monospace"><text x="66" y="180" font-size="24" fill="#aed36f">AI/ML  ·  Backend  ·  Web</text><text x="66" y="222" font-size="18" fill="#b8c6c2">CSE undergraduate at NIE, Mysuru</text></g>
+  <g stroke="#aed36f" stroke-width="5"><path d="M792 150h40M944 150h40"/></g>
+  <g font-family="Consolas,monospace" font-size="17" text-anchor="middle">
+    <rect x="680" y="92" width="112" height="116" rx="16" fill="#eaf3f1"/><text x="736" y="140" fill="#1f2f31">block 0</text><text x="736" y="174" fill="#5c6f6a">learn</text>
+    <rect x="832" y="92" width="112" height="116" rx="16" fill="#eaf3f1"/><text x="888" y="140" fill="#1f2f31">block 1</text><text x="888" y="174" fill="#5c6f6a">build</text>
+    <rect x="984" y="92" width="112" height="116" rx="16" fill="#aed36f"/><text x="1040" y="140" fill="#1f2f31">block 2</text><text x="1040" y="174" fill="#1f2f31">ship</text>
+    <circle r="7" fill="#fff" cx="792" cy="150"><animate attributeName="cx" values="792;832;944;984" dur="3s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
