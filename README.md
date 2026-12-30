@@ -7,41 +7,45 @@
   <a href="mailto:surajspz2001@gmail.com"><img src="https://img.shields.io/badge/Email-5F7F73?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-**Computer Science & Engineering undergraduate** at **The National Institute of Engineering, Mysuru** and **aspiring AI/ML engineer**. I build backend systems, algorithmic implementations and data-driven software.
+<p><img src="assets/head-about.svg" width="250" alt="About me"></p>
+
+### I'm a beginner AI/ML aspirant, studying Computer Science and Engineering at The National Institute of Engineering, Mysuru.
+
+### I'm learning the basics step by step and building small projects to practise what I learn.
 
 ---
 
-<p><img src="assets/head-projects-v3.svg" width="162" alt="Projects"></p>
+<p><img src="assets/head-projects-v3.svg" width="186" alt="Projects"></p>
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/btn-pychain-v3.svg" width="153" alt="PyChain"></a></p>
-<p>Blockchain with wallets, mining and a web dashboard</p>
-<p><img src="https://img.shields.io/badge/Python-5F7F73?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-5F7F73?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></p>
+<p><a href="https://github.com/suraaj-sp/PyChain"><img src="assets/btn-pychain-v3.svg" width="176" alt="PyChain"></a></p>
+<h4>Blockchain with wallets, mining and a web dashboard</h4>
+<p><img src="https://img.shields.io/badge/Python-5F7F73?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Flask-5F7F73?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
 </td>
 <td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/btn-examease-v3.svg" width="168" alt="ExamEase"></a></p>
-<p>Team project for exam hall seating and invigilation</p>
-<p><img src="https://img.shields.io/badge/Java-5F7F73?style=flat-square&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-5F7F73?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></p>
+<p><a href="https://github.com/suraaj-sp/ExamEase"><img src="assets/btn-examease-v3.svg" width="193" alt="ExamEase"></a></p>
+<h4>Team project for exam hall seating and invigilation</h4>
+<p><img src="https://img.shields.io/badge/Java-5F7F73?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"> <img src="https://img.shields.io/badge/Spring%20Boot-5F7F73?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"> <img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"></p>
 </td>
 <td width="33%" valign="top" align="center">
-<p><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/btn-vote-v3.svg" width="184" alt="Vote-Checker"></a></p>
-<p>Checks Indian voter eligibility rules in the browser</p>
-<p><img src="https://img.shields.io/badge/JavaScript-5F7F73?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML-5F7F73?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-5F7F73?style=flat-square&logo=css&logoColor=white" alt="CSS"></p>
+<p><a href="https://github.com/suraaj-sp/Vote-Checker"><img src="assets/btn-vote-v3.svg" width="212" alt="Vote-Checker"></a></p>
+<h4>Checks Indian voter eligibility rules in the browser</h4>
+<p><img src="https://img.shields.io/badge/JavaScript-5F7F73?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/HTML-5F7F73?style=for-the-badge&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-5F7F73?style=for-the-badge&logo=css&logoColor=white" alt="CSS"></p>
 </td>
 </tr>
 </table>
 
 ---
 
-<p><img src="assets/head-focus-v3.svg" width="212" alt="Current focus"></p>
+<p><img src="assets/head-focus-v3.svg" width="244" alt="Current focus"></p>
 
 | Machine learning | Backend | Fundamentals |
 | :---: | :---: | :---: |
-| ML workflows and algorithms from scratch, moving into PyTorch and NLP/RAG | Python services with typed FastAPI endpoints and Docker | Data structures and algorithms, Linux and C |
+| **ML workflows and algorithms from scratch, moving into PyTorch and NLP/RAG** | **Python services with typed FastAPI endpoints and Docker** | **Data structures and algorithms, Linux and C** |
 
-<p><img src="assets/head-stack-v3.svg" width="187" alt="Tech stack"></p>
+<p><img src="assets/head-stack-v3.svg" width="215" alt="Tech stack"></p>
 
 <p>
   <img src="https://img.shields.io/badge/Python-5F7F73?style=for-the-badge&logo=python&logoColor=white" alt="Python">
