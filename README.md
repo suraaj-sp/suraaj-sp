@@ -1,13 +1,15 @@
 ## Hi, I'm Suraj S P 👋
 **Beginner AI/ML aspirant** and Computer Science and Engineering student at **The National Institute of Engineering, Mysuru**. I'm learning the basics of AI/ML step by step and building small projects to practise what I learn.
 
+🌐 **Portfolio:** <a href="https://suraaj-sp.github.io">suraaj-sp.github.io</a>
+
 <a href="https://suraaj-sp.github.io"><img align="absmiddle" src="assets/globe.svg" width="28" height="28" alt="Portfolio" title="Portfolio"></a>&nbsp;&nbsp; <a href="https://linkedin.com/in/suraj-s-p-556bb23b7"><img align="absmiddle" src="assets/linkedin.svg" width="28" height="28" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp; <a href="https://x.com/Surajsp01"><img align="absmiddle" src="assets/x-twitter.svg" width="28" height="28" alt="X" title="X"></a>&nbsp;&nbsp; <a href="mailto:surajspz2001@gmail.com"><img align="absmiddle" src="assets/envelope.svg" width="28" height="28" alt="Email" title="Email"></a>
 
 ## Projects
 **PyChain**&nbsp;&nbsp;<a href="https://github.com/suraaj-sp/PyChain"><img align="absmiddle" src="https://api.iconify.design/lucide/link.svg?color=%236e7781" width="20" height="20" alt="PyChain on GitHub" title="PyChain on GitHub"></a><br>
 A blockchain with wallets, mining and a web dashboard, built with `Python`, `Flask` and `JavaScript`.
 
-**ExamEase**&nbsp;&nbsp;<a href="https://github.com/suraaj-sp/ExamEase"><img align="absmiddle" src="https://api.iconify.design/lucide/clipboard-check.svg?color=%236e7781" width="20" height="20" alt="ExamEase on GitHub" title="ExamEase on GitHub"></a><br>
+**ExamEase**&nbsp;&nbsp;<a href="https://github.com/suraaj-sp/ExamEase"><img align="absmiddle" src="https://api.iconify.design/lucide/clipboard-check.svg?color=%236e7781" width="20" height="20" alt="ExamEase on GitHub" title="ExamEase on GitHub"></a>&nbsp;&nbsp;<a href="https://examease-9108.onrender.com/">Live demo</a><br>
 A team project for exam hall seating and invigilation, built with `Java`, `Spring Boot` and `JavaScript`.
 
 **Vote-Checker**&nbsp;&nbsp;<a href="https://github.com/suraaj-sp/Vote-Checker"><img align="absmiddle" src="https://api.iconify.design/lucide/vote.svg?color=%236e7781" width="20" height="20" alt="Vote-Checker on GitHub" title="Vote-Checker on GitHub"></a><br>
